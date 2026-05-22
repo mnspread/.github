@@ -1,0 +1,78 @@
+name: User Story
+description: A user-facing capability described from the end-user perspective.
+title: "[User Story]: "
+labels: ["user-story"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## User Story
+        Fill in the sections below. **Description** and **Acceptance Criteria** are required.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: "As a [persona], I want [goal] so that [benefit]."
+      placeholder: As a user, I want...
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Conditions that must be true for this story to be considered done.
+      placeholder: |
+        - [ ] Given ... when ... then ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: discussion
+    attributes:
+      label: Discussion
+      description: Additional context, notes, or open questions.
+      placeholder: Any relevant background or open questions...
+    validations:
+      required: false
+
+  - type: markdown
+    attributes:
+      value: "---\n### Planning"
+
+  - type: input
+    id: story-points
+    attributes:
+      label: Story Points
+      description: Estimated effort (Fibonacci scale recommended).
+      placeholder: "e.g. 3"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - "1 - Critical"
+        - "2 - High"
+        - "3 - Medium"
+        - "4 - Low"
+    validations:
+      required: false
+
+  - type: markdown
+    attributes:
+      value: "---\n### Classification"
+
+  - type: dropdown
+    id: value-area
+    attributes:
+      label: Value Area
+      options:
+        - Business
+        - Architectural
+    validations:
+      required: false

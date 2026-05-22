@@ -1,0 +1,151 @@
+name: Feature
+description: A product capability that delivers value and may contain multiple user stories.
+title: "[Feature]: "
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Feature
+        Fill in the sections below. **Description** and **Acceptance Criteria** are required.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is this feature and why is it needed?
+      placeholder: Describe the feature...
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit-hypothesis
+    attributes:
+      label: Benefit Hypothesis
+      description: What outcome do we expect, and how will we measure success?
+      placeholder: We believe that... will result in... We will know this is true when...
+    validations:
+      required: false
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Conditions that must be true for this feature to be considered done.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: non-functional-requirements
+    attributes:
+      label: Non-Functional Requirements
+      description: Performance, security, scalability, accessibility, or other quality constraints.
+      placeholder: e.g. Response time < 200ms, WCAG 2.1 AA compliance...
+    validations:
+      required: false
+
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out-of-Scope
+      description: Explicitly call out what this feature does NOT include.
+      placeholder: This feature does not include...
+    validations:
+      required: false
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks
+      description: Known risks, dependencies, or assumptions.
+      placeholder: |
+        - Risk: ... Mitigation: ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: discussion
+    attributes:
+      label: Discussion
+      description: Additional context, notes, or open questions.
+      placeholder: Any relevant background or open questions...
+    validations:
+      required: false
+
+  - type: markdown
+    attributes:
+      value: "---\n### Planning"
+
+  - type: input
+    id: business-value
+    attributes:
+      label: Business Value
+      description: Relative measure of the value delivered (higher = more valuable).
+      placeholder: "e.g. 10"
+    validations:
+      required: false
+
+  - type: input
+    id: time-criticality
+    attributes:
+      label: Time Criticality
+      description: How quickly does the value decay if not delivered? (higher = more urgent).
+      placeholder: "e.g. 7"
+    validations:
+      required: false
+
+  - type: input
+    id: rr-oe
+    attributes:
+      label: RR / OE
+      description: Risk Reduction or Opportunity Enablement value.
+      placeholder: "e.g. 5"
+    validations:
+      required: false
+
+  - type: input
+    id: batch-size
+    attributes:
+      label: Batch Size
+      description: Relative size/cost of the work (lower = smaller batch).
+      placeholder: "e.g. 8"
+    validations:
+      required: false
+
+  - type: input
+    id: wsjf
+    attributes:
+      label: WSJF
+      description: "Weighted Shortest Job First score — calculated as: (Business Value + Time Criticality + RR/OE) ÷ Batch Size."
+      placeholder: "0"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - "1 - Critical"
+        - "2 - High"
+        - "3 - Medium"
+        - "4 - Low"
+    validations:
+      required: false
+
+  - type: markdown
+    attributes:
+      value: "---\n### Classification"
+
+  - type: dropdown
+    id: value-area
+    attributes:
+      label: Value Area
+      options:
+        - Business
+        - Architectural
+    validations:
+      required: false
